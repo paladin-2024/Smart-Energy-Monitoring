@@ -1,0 +1,27 @@
+# Lambda Layer Configuration for Smart Energy Monitoring
+# This layer adds common dependencies and utilities
+
+# Layer configuration
+LayerConfiguration:
+  Runtime: python3.9
+  CompatibleArchitectures: x86_64
+  Description: "Smart Energy Monitoring - Common Dependencies"
+
+# Install the following packages in the Lambda layer
+InstallPackages:
+  - pip:
+      - boto3>=1.28.0
+      - botocore>=1.31.0
+      - aiobotocore>=2.6.0
+      - moto>=4.1.0
+      - pydantic>=2.0.0
+      
+# Environment variables for the layer
+EnvironmentVariables:
+  REGION: "us-east-1"
+  LAMBDA_EXECUTION_ENV: "EnergyMonitoringLayerFunction"
+  
+# CloudWatch Log Group configuration
+CloudWatchLogGroup:
+  LogGroupName: /aws/lambda/[function]
+  RetentionInDays: 30

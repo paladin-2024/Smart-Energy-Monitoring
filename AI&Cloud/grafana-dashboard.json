@@ -1,0 +1,202 @@
+{
+  "dashboard": {
+    "id": null,
+    "uid": "smart-energy-monitoring",
+    "title": "Smart Energy Monitoring - Dashboard",
+    "tags": ["energy", "iot", "aws"],
+    "timezone": "browser",
+    "schemaVersion": 16,
+    "version": 0,
+    "refresh": "5s",
+    "rows": [
+      {
+        "title": "Real-time Telemetry",
+        "height": "250px",
+        "collapsed": false,
+        "panels": [
+          {
+            "id": 1,
+            "gridPos": {"x": 0, "y": 0, "w": 12, "h": 8},
+            "title": "Power Consumption (kW)",
+            "type": "graph",
+            "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+            "options": {
+              "legend": {"show": true},
+              "tooltip": {"mode": "single"}
+            }
+          },
+          {
+            "id": 2,
+            "gridPos": {"x": 12, "y": 0, "w": 12, "h": 8},
+            "title": "Temperature (°C)",
+            "type": "graph",
+            "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+            "options": {
+              "legend": {"show": true}
+            }
+          },
+          {
+            "id": 3,
+            "gridPos": {"x": 0, "y": 8, "w": 24, "h": 8},
+            "title": "Device Status",
+            "type": "graph",
+            "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+            "options": {
+              "legend": {"show": true}
+            }
+          }
+        ]
+      },
+      {
+        "title": "AI Predictions",
+        "height": "250px",
+        "collapsed": false,
+        "panels": [
+          {
+            "id": 4,
+            "gridPos": {"x": 0, "y": 0, "w": 12, "h": 8},
+            "title": "Next Hour Prediction",
+            "type": "graph",
+            "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+            "options": {
+              "legend": {"show": true}
+            }
+          },
+          {
+            "id": 5,
+            "gridPos": {"x": 12, "y": 0, "w": 12, "h": 8},
+            "title": "Power Forecast Error (MAPE)",
+            "type": "graph",
+            "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+            "options": {
+              "legend": {"show": true}
+            }
+          }
+        ]
+      },
+      {
+        "title": "System Health",
+        "height": "250px",
+        "collapsed": false,
+        "panels": [
+          {
+            "id": 6,
+            "gridPos": {"x": 0, "y": 0, "w": 8, "h": 8},
+            "title": "Lambda Function CPU",
+            "type": "graph",
+            "datasource": {"type": "cloudwatch-datasource", "uid": "cloudwatch"}
+          },
+          {
+            "id": 7,
+            "gridPos": {"x": 8, "y": 0, "w": 8, "h": 8},
+            "title": "Lambda Function Memory",
+            "type": "graph",
+            "datasource": {"type": "cloudwatch-datasource", "uid": "cloudwatch"}
+          },
+          {
+            "id": 8,
+            "gridPos": {"x": 16, "y": 0, "w": 8, "h": 8},
+            "title": "DynamoDB Write Latency",
+            "type": "graph",
+            "datasource": {"type": "cloudwatch-datasource", "uid": "cloudwatch"}
+          },
+          {
+            "id": 9,
+            "gridPos": {"x": 0, "y": 8, "w": 24, "h": 8},
+            "title": "Circuit Breaker Status",
+            "type": "stat",
+            "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+            "options": {
+              "orientation": "auto"
+            }
+          }
+        ]
+      }
+    ],
+    "panels": [
+      {
+        "id": 1,
+        "gridPos": {"x": 0, "y": 0, "w": 12, "h": 8},
+        "title": "Power Consumption (kW)",
+        "type": "graph",
+        "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+        "options": {
+          "legend": {"show": true},
+          "tooltip": {"mode": "single"}
+        }
+      },
+      {
+        "id": 2,
+        "gridPos": {"x": 12, "y": 0, "w": 12, "h": 8},
+        "title": "Temperature (°C)",
+        "type": "graph",
+        "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+        "options": {
+          "legend": {"show": true}
+        }
+      },
+      {
+        "id": 3,
+        "gridPos": {"x": 0, "y": 8, "w": 24, "h": 8},
+        "title": "Device Status",
+        "type": "graph",
+        "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+        "options": {
+          "legend": {"show": true}
+        }
+      },
+      {
+        "id": 4,
+        "gridPos": {"x": 0, "y": 16, "w": 12, "h": 8},
+        "title": "Next Hour Prediction",
+        "type": "graph",
+        "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+        "options": {
+          "legend": {"show": true}
+        }
+      },
+      {
+        "id": 5,
+        "gridPos": {"x": 12, "y": 16, "w": 12, "h": 8},
+        "title": "Power Forecast Error (MAPE)",
+        "type": "graph",
+        "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+        "options": {
+          "legend": {"show": true}
+        }
+      },
+      {
+        "id": 6,
+        "gridPos": {"x": 0, "y": 24, "w": 8, "h": 8},
+        "title": "Lambda Function CPU",
+        "type": "graph",
+        "datasource": {"type": "cloudwatch-datasource", "uid": "cloudwatch"}
+      },
+      {
+        "id": 7,
+        "gridPos": {"x": 8, "y": 24, "w": 8, "h": 8},
+        "title": "Lambda Function Memory",
+        "type": "graph",
+        "datasource": {"type": "cloudwatch-datasource", "uid": "cloudwatch"}
+      },
+      {
+        "id": 8,
+        "gridPos": {"x": 16, "y": 24, "w": 8, "h": 8},
+        "title": "DynamoDB Write Latency",
+        "type": "graph",
+        "datasource": {"type": "cloudwatch-datasource", "uid": "cloudwatch"}
+      },
+      {
+        "id": 9,
+        "gridPos": {"x": 0, "y": 32, "w": 24, "h": 8},
+        "title": "Circuit Breaker Status",
+        "type": "stat",
+        "datasource": {"type": "infinitydatasource", "uid": "infinity"},
+        "options": {
+          "orientation": "auto"
+        }
+      }
+    ]
+  },
+  "overwrite": true
+}

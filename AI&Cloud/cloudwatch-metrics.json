@@ -1,0 +1,51 @@
+{
+  "Metrics": [
+    {
+      "Namespace": "EnergyMonitoring/Lambda",
+      "MetricName": "PowerConsumption",
+      "Dimensions": ["DeviceId"],
+      "Unit": "Kilowatts"
+    },
+    {
+      "Namespace": "EnergyMonitoring/Lambda",
+      "MetricName": "Temperature",
+      "Dimensions": ["DeviceId"],
+      "Unit": "Celsius"
+    },
+    {
+      "Namespace": "EnergyMonitoring/Lambda",
+      "MetricName": "Voltage",
+      "Dimensions": ["DeviceId"],
+      "Unit": "Volts"
+    },
+    {
+      "Namespace": "EnergyMonitoring/Lambda",
+      "MetricName": "CircuitBreakerState",
+      "Dimensions": [],
+      "Unit": "Count",
+      "ValueMappings": [
+        {"value": 1, "text": "CLOSED"},
+        {"value": 2, "text": "OPEN"},
+        {"value": 3, "text": "HALF_OPEN"}
+      ]
+    },
+    {
+      "Namespace": "EnergyMonitoring/Lambda",
+      "MetricName": "CircuitBreakerFailures",
+      "Dimensions": [],
+      "Unit": "Count"
+    },
+    {
+      "Namespace": "EnergyMonitoring/Forecasting",
+      "MetricName": "PredictionAccuracy",
+      "Dimensions": [],
+      "Unit": "Percent"
+    },
+    {
+      "Namespace": "EnergyMonitoring/DeviceHealth",
+      "MetricName": "UptimeHours",
+      "Dimensions": ["DeviceId"],
+      "Unit": "Seconds"
+    }
+  ]
+}
