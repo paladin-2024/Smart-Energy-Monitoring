@@ -542,7 +542,7 @@ Smart Energy Monitoring System/
 │   ├── matlab_analysis.m              # MATLAB moving average script
 │   └── THINGSPEAK_SETUP.md            # ThingSpeak setup guide
 │
-├── AI&Cloud /                         # Part C — AWS IoT + AI
+├── AI&Cloud /                        # Part C — AWS IoT + AI
 │   ├── sketch_aws.ino                 # ESP32 firmware (MQTT/TLS)
 │   ├── lambda_function.py             # Lambda AI function
 │   ├── aws_iot_policy.json            # IoT Core policy document

@@ -59,7 +59,7 @@ Smart Energy Monitoring System/
 │   ├── sketch_wifi.ino
 │   ├── matlab_analysis.m
 │   └── THINGSPEAK_SETUP.md
-├── AI&Cloud /                         ← Part C (30 marks)
+├── AI&Cloud /                        ← Part C (30 marks)
 │   ├── sketch_aws.ino
 │   ├── lambda_function.py
 │   ├── aws_iot_policy.json
